@@ -1,6 +1,4 @@
-# Welcome to "Welcome Bot Project"
-
-### API Endpoints for welcome_bot project:
+# API Endpoints for welcome_bot project
 
 `/messages`
 > Show all messages
