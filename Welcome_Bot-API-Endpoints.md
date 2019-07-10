@@ -7,10 +7,10 @@
 `/messages/create`
 
 > Edit selected message
-`/messages/message/id/edit`
+`/messages/edit/id`
 
 > Delete selected message
-`/messages/message/id/delete`
+`/messages/delete/id`
 
 > Show all triggers
 `/triggers`
@@ -19,10 +19,10 @@
 `/triggers/create`
 
 > Edit selected trigger
-`/triggers/trigger/id/edit`
+`/triggers/edit/id`
 
 > Delete selected trigger
-`/triggers/trigger/id/delete`
+`/triggers/delete/id`
 
 > Show all schedules
 `/schedules`
@@ -31,7 +31,7 @@
 `/schedules/create`
 
 > Edit selected schedule
-`/schedules/schedule/id/edit`
+`/schedules/edit/id`
 
 > Delete selected schedule
-    `/schedules/schedule/id/delete`
+`/schedules/delete/id`
