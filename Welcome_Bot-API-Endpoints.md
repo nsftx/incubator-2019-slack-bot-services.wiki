@@ -1,37 +1,37 @@
 # API Endpoints for welcome_bot project
 
-`/messages`
 > Show all messages
+`/messages`
 
-`/messages/create`
 > Create new message
+`/messages/create`
 
-`/messages/message/id/edit`
 > Edit selected message
+`/messages/message/id/edit`
 
-`/messages/message/id/delete`
 > Delete selected message
+`/messages/message/id/delete`
 
-`/triggers`
 > Show all triggers
+`/triggers`
 
-`/triggers/create`
 > Create new trigger
+`/triggers/create`
 
-`/triggers/trigger/id/edit`
 > Edit selected trigger
+`/triggers/trigger/id/edit`
 
-`/triggers/trigger/id/delete`
 > Delete selected trigger
+`/triggers/trigger/id/delete`
 
-`/schedules`
 > Show all schedules
+`/schedules`
 
-`/schedules/create`
 > Create new schedule
+`/schedules/create`
 
-`/schedules/schedule/id/edit`
 > Edit selected schedule
+`/schedules/schedule/id/edit`
 
-`/schedules/schedule/id/delete`
 > Delete selected schedule
+    `/schedules/schedule/id/delete`
