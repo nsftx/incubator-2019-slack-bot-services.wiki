@@ -2,8 +2,8 @@
 
 ### API Endpoints for welcome_bot project:
 
-`/`
-> HOME PAGE ... Show all messages
+`/messages`
+> Show all messages
 
 `/messages/create`
 > Create new message
