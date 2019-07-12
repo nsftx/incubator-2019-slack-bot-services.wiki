@@ -8,7 +8,10 @@
 * instaliran IDE (preporučujem STS jer prati ovaj tutorijal)
 * strpljenje
 
-Tehnički koraci potrebni za pokretanje samog servisa:
+### Konfigurisanje MarieDB
+* to be continued
+
+### Tehnički koraci potrebni za pokretanje samog servisa:
 
 * importovanje projekta
 
