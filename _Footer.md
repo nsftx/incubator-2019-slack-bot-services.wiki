@@ -10,14 +10,16 @@
 
 Tehnički koraci potrebni za pokretanje samog servisa:
 
-* importovati projekt u neki od IDE-ova
+* importovanje projekta
+
 1. pokrenuti IDE duplim klikom na ikonicu
 2. desni klik na package explorer
 3. iz pop up menija izabrati "import" opciju
 4. izabrati opciju "import as existing maven project"
 5. slijediti reprezentativne upute IDE-a
 
-*pokretanje projekta
+* pokretanje servisa
+
 1. desni klik na importovani projekat
 2. hover preko opcije "Run as"
 3. odabir opcije "run as spring boot project"
