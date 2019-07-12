@@ -1,11 +1,11 @@
 ## Koraci za jednostavno pokretanje servisa
-* jos nije definisano
+* još nije definisano
 
-## Za lokalno pokretanje Slack-bot servisa baziranog na Spring-boot tehnologiji koje ima u cilju i pregled koda potrebno je ispoštovati slijedece preduvjete: 
+## Za lokalno pokretanje Slack-bot servisa baziranog na Spring-boot tehnologiji koje ima u cilju i pregled koda potrebno je ispoštovati slijedeće preduvjete: 
 
 * instaliran Java Develompment Kit ver. 11 
-* instaliran i konfigurisan relacioni database menadzment sistem - MariaDB 
-* instaliran IDE (eclipse ili STS) radi lakseg pokretanja servisa 
+* instaliran i konfigurisan relacioni database menadžment sistem - MariaDB 
+* instaliran IDE (eclipse ili STS) radi lakšeg pokretanja servisa 
 * strpljenje
 
 Tehnički koraci potrebni za pokretanje samog servisa:
@@ -23,5 +23,5 @@ Tehnički koraci potrebni za pokretanje samog servisa:
 1. desni klik na importovani projekat
 2. hover preko opcije "Run as"
 3. odabir opcije "run as spring boot project"
-4. ako je sve ispalo kako treba, servis je pokrenut na defaultni tomcat port 8080
+4. ako je sve ispalo kako treba, servis je pokrenut na defoltni tomcat port 8080
 
