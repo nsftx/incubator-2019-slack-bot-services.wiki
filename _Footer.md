@@ -5,7 +5,7 @@
 
 * instaliran Java Develompment Kit ver. 11 
 * instaliran i konfigurisan relacioni database menadžment sistem - MariaDB 
-* instaliran IDE (eclipse ili STS) radi lakšeg pokretanja servisa 
+* instaliran IDE (preporučujem STS jer prati ovaj tutorijal)
 * strpljenje
 
 Tehnički koraci potrebni za pokretanje samog servisa:
