@@ -34,8 +34,8 @@ Rad sa porukama u trenutnoj fazi je moguc sa i bez "usera"
 * "/api/message/{id}"
 * primjer: "https://localhost:8080/api/message/1"
 
-## Rad sa porukama sa upotrebom korisnika (usera): 
-JOŠ NIJE U POTPUNOSTI IMPLEMENTIRANO, PREDLAZE SE KORISTENJE NACINA IZNAD
+## Rad sa porukama sa upotrebom korisnika (usera) NEMOJ KORISTIT, NEMA GA: 
+NEMOJ JOS KORISTIT
 
 1. ### Korisnik kreira poruku (POST):
 * primjer: "api/{userId}/message"
