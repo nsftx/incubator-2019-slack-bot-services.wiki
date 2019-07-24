@@ -82,6 +82,25 @@
 ```
 4. ### Apdejtuj određenu poruku (PUT)
 * "/api/message/{id}"
+* primjer:
+* request body:
+```
+{
+	"text": "izmjenjen tekst",
+	"title": "title poruke"
+}
+``` 
+* response body:
+```
+{
+    "title": "title poruke",
+    "text": "izmjenjen tekst",
+    "id": 1,
+    "created_at": "2019-07-24T06:57:54.000+0000"
+}
+```
+
+
 * primjer: "https://localhost:8080/api/message/1"
 5. ### Izbrisi odredjenu poruku (DELETE) 
 * "/api/message/{id}"
