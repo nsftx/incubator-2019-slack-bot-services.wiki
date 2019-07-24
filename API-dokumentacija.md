@@ -69,8 +69,8 @@
 }
 ```
 3. ### Dohvati određenu poruku (GET):
-* "/api/message/{id}
-* primjer: "https://localhost:8080/api/message/1" 
+* "/api/messages/{id}
+* primjer: "https://localhost:8080/api/messages/1" 
 * response body: 
 ```
 {
@@ -81,8 +81,8 @@
 }
 ```
 4. ### Apdejtuj određenu poruku (PUT)
-* "/api/message/{id}"
-* primjer:
+* "/api/messages/{id}"
+* primjer: "https://localhost:8080/api/messages/1"
 * request body:
 ```
 {
@@ -102,7 +102,7 @@
 
 * primjer: "https://localhost:8080/api/message/1"
 5. ### Izbrisi odredjenu poruku (DELETE) 
-* "/api/message/{id}"
-* primjer: "https://localhost:8080/api/message/1"
+* "/api/messages/{id}"
+* primjer: "https://localhost:8080/api/messages/1"
 * response: prazan response body i 204 status code
 
