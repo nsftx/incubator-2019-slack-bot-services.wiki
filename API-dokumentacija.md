@@ -100,7 +100,6 @@
 }
 ```
 
-* primjer: "https://localhost:8080/api/message/1"
 5. ### Izbrisi odredjenu poruku (DELETE) 
 * "/api/messages/{id}"
 * primjer: "https://localhost:8080/api/messages/1"
