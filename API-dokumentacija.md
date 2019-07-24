@@ -18,10 +18,16 @@
 
 Rad sa porukama u trenutnoj fazi je moguc sa i bez "usera"
 
-## Rad sa porukama bez upotrebe korisnika (usera):
+## Rad sa porukama:
 
 1. ### Kreiraj poruku (POST):
-* primjer: "https://localhost:8080/api/message"
+* primjer: "https://localhost:8080/api/messages"
+
+`{
+	"text": "asdasd",
+	"title": "12312312"
+}`
+
 2. ### Dohvati sve poruke (GET):
 * "/api/message"
 3. ### Dohvati određenu poruku (GET):
