@@ -1,23 +1,5 @@
 # Krajnje tacke API-ja
 
-## Rad sa korisnicima
-
-1. ### Kreiraj korisnika (POST):
-* primjer: "https://localhost:8080/api/user"
-2. ### Dohvati sve korisnike (GET):
-* "/api/user"
-3. ### Dohvati određenog korisnika (GET):
-* "/api/user/{userId}
-* primjer: "https://localhost:8080/api/user/1" 
-4. ### Apdejtuj određenog korisnika (PUT)
-* "/api/user/{userId}"
-* primjer: "https://localhost:8080/api/user/1"
-5. ### Izbrisi odredjenog korisnika (DELETE) 
-* "/api/user/{userId}"
-* primjer: "https://localhost:8080/api/message/1"
-
-Rad sa porukama u trenutnoj fazi je moguc sa i bez "usera"
-
 ## Rad sa porukama:
 
 1. ### Kreiraj poruku (POST):
@@ -35,7 +17,52 @@ Rad sa porukama u trenutnoj fazi je moguc sa i bez "usera"
     "created_at": "2019-07-24T09:59:22.206+0000"
 }`
 2. ### Dohvati sve poruke (GET):
-* "/api/message"
+* "/api/messages"
+* primjer: "https://localhost:8080/api/messages"
+* response body: 
+`
+{
+    "content": [
+        {
+            "title": "asd",
+            "text": "1111",
+            "id": 1,
+            "created_at": "2019-07-24T06:57:54.000+0000"
+        },
+        {
+            "title": "1231231231",
+            "text": "123123",
+            "id": 2,
+            "created_at": "2019-07-24T06:57:59.000+0000"
+        }
+    ],
+    "pageable": {
+        "sort": {
+            "unsorted": true,
+            "sorted": false,
+            "empty": true
+        },
+        "offset": 0,
+        "pageSize": 20,
+        "pageNumber": 0,
+        "paged": true,
+        "unpaged": false
+    },
+    "totalPages": 1,
+    "totalElements": 6,
+    "last": true,
+    "number": 0,
+    "sort": {
+        "unsorted": true,
+        "sorted": false,
+        "empty": true
+    },
+    "size": 20,
+    "first": true,
+    "numberOfElements": 6,
+    "empty": false
+}
+`
 3. ### Dohvati određenu poruku (GET):
 * "/api/message/{id}
 * primjer: "https://localhost:8080/api/message/1" 
