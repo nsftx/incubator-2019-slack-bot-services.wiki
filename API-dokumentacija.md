@@ -105,3 +105,118 @@
 * primjer: "https://localhost:8080/api/messages/1"
 * response: prazan response body i 204 status code
 
+
+## Rad sa trigerima:
+
+1. ### Kreiraj triger (POST):
+* primjer: "https://localhost:8080/api/triggers"
+* request body:
+```
+{
+	"channel": "channel one",
+	"triggerType": "on chanel join",
+	"active": "true",
+	"messageId": "5"
+}
+```
+* response body:
+```
+{
+    "triggerId": 36,
+    "channel": "channel one",
+    "triggerType": "on chanel join",
+    "active": true,
+    "message": {
+        "title": "12312312",
+        "text": "asdasd",
+        "id": 5,
+        "created_at": "2019-07-24T07:52:12.000+0000"
+    }
+}
+```
+
+2. ### Dohvati sve poruke (GET):
+* "/api/messages"
+* primjer: "https://localhost:8080/api/messages"
+* response body: 
+```
+{
+    "content": [
+        {
+            "triggerId": 36,
+            "channel": "channel one",
+            "triggerType": "on chanel join",
+            "active": true,
+            "message": {
+                "title": "12312312",
+                "text": "asdasd",
+                "id": 5,
+                "created_at": "2019-07-24T07:52:12.000+0000"
+            }
+        }
+    ],
+    "pageable": {
+        "sort": {
+            "sorted": false,
+            "unsorted": true,
+            "empty": true
+        },
+        "offset": 0,
+        "pageSize": 20,
+        "pageNumber": 0,
+        "paged": true,
+        "unpaged": false
+    },
+    "totalPages": 1,
+    "totalElements": 7,
+    "last": true,
+    "number": 0,
+    "sort": {
+        "sorted": false,
+        "unsorted": true,
+        "empty": true
+    },
+    "size": 20,
+    "first": true,
+    "numberOfElements": 7,
+    "empty": false
+}
+```
+3. ### Dohvati određenu poruku (GET):
+* "/api/messages/{id}
+* primjer: "https://localhost:8080/api/messages/1" 
+* response body: 
+```
+{
+    "title": "asd",
+    "text": "1111",
+    "id": 1,
+    "created_at": "2019-07-24T06:57:54.000+0000"
+}
+```
+4. ### Apdejtuj određenu poruku (PUT)
+* "/api/messages/{id}"
+* primjer: "https://localhost:8080/api/messages/1"
+* request body:
+```
+{
+	"text": "izmjenjen tekst",
+	"title": "title poruke"
+}
+``` 
+* response body:
+```
+{
+    "title": "title poruke",
+    "text": "izmjenjen tekst",
+    "id": 1,
+    "created_at": "2019-07-24T06:57:54.000+0000"
+}
+```
+
+5. ### Izbrisi odredjenu poruku (DELETE) 
+* "/api/messages/{id}"
+* primjer: "https://localhost:8080/api/messages/1"
+* response: prazan response body i 204 status code
+
+
