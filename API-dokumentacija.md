@@ -7,6 +7,7 @@
 * request body:
 `{
 	"text": "asdasd",
+
 	"title": "12312312"
 }`
 * response body:
