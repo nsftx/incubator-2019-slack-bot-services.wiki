@@ -5,24 +5,24 @@
 1. ### Kreiraj poruku (POST):
 * primjer: "https://localhost:8080/api/messages"
 * request body:
-`
+```
 {  
 	"text": "asdasd",  
 	"title": "12312312"  
 }`  
-`
+```
 * response body:
-`{
+```{
     "title": "12312312",
     "text": "asdasd",
     "id": 6,
     "created_at": "2019-07-24T09:59:22.206+0000"
-}`
+}```
 2. ### Dohvati sve poruke (GET):
 * "/api/messages"
 * primjer: "https://localhost:8080/api/messages"
 * response body: 
-`
+```
 {
     "content": [
         {
@@ -64,7 +64,7 @@
     "numberOfElements": 6,
     "empty": false
 }
-`
+```
 3. ### Dohvati određenu poruku (GET):
 * "/api/message/{id}
 * primjer: "https://localhost:8080/api/message/1" 
