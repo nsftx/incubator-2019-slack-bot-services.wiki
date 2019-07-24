@@ -6,10 +6,10 @@
 * primjer: "https://localhost:8080/api/messages"
 * request body:
 `
-{\
-	"text": "asdasd",\
-	"title": "12312312"\
-}`\
+{ <br>
+	"text": "asdasd", <br>
+	"title": "12312312" <br>
+}`<br>
 `
 * response body:
 `{
