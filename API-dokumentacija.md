@@ -5,11 +5,10 @@
 1. ### Kreiraj poruku (POST):
 * primjer: "https://localhost:8080/api/messages"
 * request body:
-`{
+> {
 	"text": "asdasd",
-
 	"title": "12312312"
-}`
+}`> 
 * response body:
 `{
     "title": "12312312",
