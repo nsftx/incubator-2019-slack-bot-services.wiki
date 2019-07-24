@@ -68,6 +68,15 @@
 3. ### Dohvati određenu poruku (GET):
 * "/api/message/{id}
 * primjer: "https://localhost:8080/api/message/1" 
+* response body: 
+```
+{
+    "title": "asd",
+    "text": "1111",
+    "id": 1,
+    "created_at": "2019-07-24T06:57:54.000+0000"
+}
+```
 4. ### Apdejtuj određenu poruku (PUT)
 * "/api/message/{id}"
 * primjer: "https://localhost:8080/api/message/1"
