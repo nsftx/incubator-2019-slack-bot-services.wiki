@@ -239,6 +239,7 @@
 
 1. ### Kreiraj schedules (POST):
 * primjer: "https://localhost:8080/api/schedules"
+* datum je u ovom slucaju proslijeđen kao: `new Date().toISOString()`
 * request body: 
 ```
 {
