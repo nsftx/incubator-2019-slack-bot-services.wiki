@@ -104,6 +104,7 @@
 * "/api/messages/{id}"
 * primjer: "https://localhost:8080/api/messages/1"
 * response: prazan response body i 204 status code
+* brise sve triggere i scheduale koji su vezani za poruku
 
 
 ## Rad sa triggerima:
@@ -136,7 +137,7 @@
 ```
 
 2. ### Dohvati sve triggere (GET):
-* "/api/messages"
+* "/api/triggers"
 * primjer: "https://localhost:8080/api/triggers"
 * response body: 
 ```
@@ -231,6 +232,134 @@
 5. ### Izbrisi odredjeni trigger (DELETE) 
 * "/api/triggers/{id}"
 * primjer: "https://localhost:8080/api/triggers/1"
+* response: prazan response body i 204 status code
+
+
+## Rad sa schedualima:
+
+1. ### Kreiraj schedules (POST):
+* primjer: "https://localhost:8080/api/schedules"
+* request body: 
+```
+{
+	"active": true,
+	"repeat": true,
+	"messageId": "1",
+	"runAt": "2019-07-25T11:03:40.356Z"
+}
+```
+* response body:
+```
+{
+    "id": 1,
+    "active": true,
+    "repeat": true,
+    "runAt": "2019-07-25T11:03:40.356+0000",
+    "message": {
+        "id": 1,
+        "title": "123123123",
+        "text": "123123123123123",
+        "created_at": "2019-07-25T13:22:40.000+0000"
+    }
+}
+```
+
+2. ### Dohvati sve schedules (GET):
+* "/api/schedules"
+* primjer: "https://localhost:8080/api/schedules"
+* response body: 
+```
+{
+    "content": [
+        {
+            "id": 1,
+            "active": true,
+            "repeat": true,
+            "runAt": "2019-07-25T11:03:40.000+0000",
+            "message": {
+                "id": 1,
+                "title": "123123123",
+                "text": "123123123123123",
+                "created_at": "2019-07-25T13:22:40.000+0000"
+            }
+        }
+    ],
+    "pageable": {
+        "sort": {
+            "unsorted": true,
+            "sorted": false,
+            "empty": true
+        },
+        "offset": 0,
+        "pageNumber": 0,
+        "pageSize": 20,
+        "paged": true,
+        "unpaged": false
+    },
+    "totalPages": 1,
+    "totalElements": 1,
+    "last": true,
+    "number": 0,
+    "sort": {
+        "unsorted": true,
+        "sorted": false,
+        "empty": true
+    },
+    "size": 20,
+    "first": true,
+    "numberOfElements": 1,
+    "empty": false
+}
+```
+3. ### Dohvati određeni schedules (GET):
+* "/api/schedules/{id}
+* primjer: "https://localhost:8080/api/schedules/1" 
+* response body: 
+```
+{
+    "id": 1,
+    "active": true,
+    "repeat": true,
+    "runAt": "2019-07-25T11:03:40.000+0000",
+    "message": {
+        "id": 1,
+        "title": "123123123",
+        "text": "123123123123123",
+        "created_at": "2019-07-25T13:22:40.000+0000"
+    }
+}
+```
+4. ### Izmjeni određeni trigger (PUT)
+* "/api/schedules/{id}"
+* primjer: "https://localhost:8080/api/schedules/1"
+* request body:
+```
+{
+	"active": true,
+	"repeat": false,
+	"messageId": "1",
+	"runAt": "2020-07-25T11:03:40.356Z"
+}
+``` 
+* response body:
+```
+{
+    "id": 1,
+    "active": true,
+    "repeat": false,
+    "runAt": "2020-07-25T11:03:40.356+0000",
+    "message": {
+        "id": 1,
+        "title": "123123123",
+        "text": "123123123123123",
+        "created_at": "2019-07-25T13:22:40.000+0000"
+    }
+}
+```
+
+5. ### Izbrisi odredjeni schedules (DELETE) 
+* "/api/schedules/{id}"
+* primjer: "https://localhost:8080/api/schedules/1"
 * response: prazan response body i 204 status code
 
 
