@@ -13,7 +13,13 @@ To use mentioned functions, certain arguments need to be passed:
 
 > Method accepts 2 arguments:
 
-> `String channel` -- ID/Name of channel on which message will be posted
-> `String text` Text to send, which will be displayed in message
+> `String channel` -- **REQUIRED** ID/Name of channel on which message will be posted
+> `String text` -- **REQUIRED** Text to send, which will be displayed in message
 
 > Method returns boolean value which is equal to **TRUE** if message is successfully sent and **FALSE** if sending failed.
+
+### 2. **_Private message_**
+
+`boolean sendPrivateMessage(String channel, String text, String user);`
+
+> Method accepts 3 arguments:
