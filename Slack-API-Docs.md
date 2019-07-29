@@ -12,5 +12,5 @@ To use mentioned functions, certain arguments need to be passed:
 `boolean sendMessage(String channel, String text);`
 This method accepts 2 arguments:
 
-`String channel` > ID/Name of channel on which message will be posted
+`String channel` >>  ID/Name of channel on which message will be posted <<
 `String text` > Text to send, which will be displayed in message
