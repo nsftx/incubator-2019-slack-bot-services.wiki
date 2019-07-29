@@ -8,4 +8,5 @@
 
 To use mentioned functions, certain arguments need to be passed:
 1. **_Public messages_**
+
 `boolean sendMessage(String channel, String text);`
