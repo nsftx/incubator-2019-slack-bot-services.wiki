@@ -17,7 +17,7 @@ Method accepts 2 arguments:
 
 > `String text` -- **REQUIRED** Text to send, which will be displayed in message
 
-> Method returns boolean value which is equal to **TRUE** if message is successfully sent and **FALSE** if sending failed.
+Method returns boolean value which is equal to **TRUE** if message is successfully sent and **FALSE** if sending failed.
 
 ### 2. **_Private message_**
 
