@@ -1,9 +1,10 @@
-## Slack API Implementation provides app users with options to:
+## Slack API Implementation provides app developers with options to:
 * Send messages (public and private)
 * Create schedules (non-repeating and repeating)
 * Delete schedules
+* Get the list of channels
 
-To use mentioned functions, some arguments need to be passed:
+Some of methods required specific arguments to be passes in order to use them.
 
 ### FOR OPTIONAL ARGUMENTS - PASS "null" IF ARGUMENT NOT NEEDED!
 
