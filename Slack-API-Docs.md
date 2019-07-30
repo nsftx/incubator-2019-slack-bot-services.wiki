@@ -5,7 +5,7 @@
 
 To use mentioned functions, certain arguments need to be passed:
 
-## FOR OPTIONAL ARGUMENTS - PASS "null" IF YOU DON'T NEED THAT ARGUMENT
+### FOR OPTIONAL ARGUMENTS - PASS "null" IF YOU DON'T NEED THAT ARGUMENT
 
 ### 1. **_Send messages_**
 
