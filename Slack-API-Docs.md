@@ -37,6 +37,8 @@ Method accepts 5 arguments:
 
 > **REQUIRED** `boolean doRepeat` -- True if message is recurring, False if not.
 
-> **OPTIONAL** `String user` -- Date and Time at which message will be send. Used for recurring messages. If "doRepeat" is set to true, and user is not null, then reminder will be set for that user. Else if user is null, then reminder will be set for user that set reminder.
+> **OPTIONAL** `String user` -- User for which to set recurring message. 
+
+> _**"User" argument is used only for recurring messages. If "doRepeat" is set to true, and user is not null, then recurring message will be set for that user. Else if user is null, then recurring message will be set for user that set recurring message.**_
 
 Method returns ID of scheduled message (as String), which means that message is successfully scheduled and that ID can be used to delete message.
