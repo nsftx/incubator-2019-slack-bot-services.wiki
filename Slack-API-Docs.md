@@ -23,13 +23,13 @@ Method accepts 3 arguments:
 
 Method returns boolean value which is equal to **TRUE** if message is successfully sent and **FALSE** if sending failed.
 
-### 3. **_Create schedules_**
+### 2. **_Create schedules_**
 
 `String createSchedule(String channel, String text, Date postAt, boolean doRepeat, String user);`
 
 Method accepts 5 arguments:
 
-> **REQUIRED** `String channel` -- ID/Name of channel to which user belongs
+> **REQUIRED** `String channel` -- ID/Name of channel to which to send message
 
 > **REQUIRED** `String text` -- Text to send, which will be displayed in message
 
@@ -42,3 +42,15 @@ Method accepts 5 arguments:
 > _**"User" argument is used only for recurring messages. If "doRepeat" is set to true, and user is not null, then recurring message will be set for that user. Else if user is null, then recurring message will be set for user that set recurring message.**_
 
 Method returns ID of scheduled message (as String), which means that message is successfully scheduled and that ID can be used to delete message.
+
+### 3. **_Delete schedules_**
+
+`boolean deleteSchedule(String messageID, String channel);`
+
+Method accepts 2 arguments:
+
+> **REQUIRED** `String messageID` -- ID of the message to delete
+
+> **OPTIONAL** `String channel` -- ID/Name of channel where message was scheduled
+
+> **_If "channel" is not null, recurring message will be deleted. Else, normal scheduled message will be deleted_**
