@@ -3,7 +3,7 @@
 * Create schedules (non-repeating and repeating)
 * Delete schedules
 
-To use mentioned functions, certain arguments need to be passed:
+To use mentioned functions, some arguments need to be passed:
 
 ### FOR OPTIONAL ARGUMENTS - PASS "null" IF ARGUMENT NOT NEEDED!
 
