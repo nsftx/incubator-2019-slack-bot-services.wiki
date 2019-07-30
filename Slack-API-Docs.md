@@ -53,4 +53,14 @@ Method accepts 2 arguments:
 
 > **OPTIONAL** `String channel` -- ID/Name of channel where message was scheduled
 
-> **_If "channel" is not null, recurring message will be deleted. Else, normal scheduled message will be deleted_**
+> **_If "channel" is not null, recurring message will be deleted. Else, normal scheduled message will be deleted._**
+
+Method returns boolean value which is equal to **TRUE** if message is successfully deleted and **FALSE** if deleting failed.
+
+### 4. **_Get list of channels_**
+
+`HashMap<String,String> getChannelsList();`
+
+Method doesn't accept any arguments.
+
+Returns the List of Key-Value pairs of channels, where Key is name of the channel, and Value is ID of channel. Used to display list of channels to user, to enable selecting channel to which to send message.
