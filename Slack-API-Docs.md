@@ -19,7 +19,7 @@ Method accepts 3 arguments:
 
 > **OPTIONAL** `String user` -- User to which you want to send message. 
 
-> If "user" argument is empty, public message will be sent. Else, private message to that user will be sent.
+> _**If "user" argument is empty, public message will be sent. Else, private message to that user will be sent.**_
 
 Method returns boolean value which is equal to **TRUE** if message is successfully sent and **FALSE** if sending failed.
 
