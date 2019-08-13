@@ -1,5 +1,5 @@
 ## Slack API Implementation provides app developers with options to:
-* Send messages (public and private)
+* Send messages (public, private, poll)
 * Create schedules (non-repeating and repeating)
 * Delete schedules
 * Get the list of channels
@@ -8,66 +8,100 @@ Some methods require arguments to be passed in order to use them.
 
 ### 1. **_Send messages_**
 
-> PUBLIC MESSAGE
+> _**PUBLIC MESSAGE**_
 
-`HashMap<String,String> sendMessage(String channel, String text);`
+`boolean sendMessage(String channel, String text, boolean isSmallImage);`
 
-Method accepts 2 arguments:
+Method accepts 2 arguments + 1 optional:
 
-> `String channel` - ID/Name of channel on which message will be posted
+> `String channel` - ID/Name of channel on which message will be posted,
 
-> `String text` - Text to send, which will be displayed in message
+> `String text` - Text of the message being send.
 
-Method returns map of key-value with keys "status" and "message", showing if message was sent successfully, and error details if message failed to send.
+> _OPTIONAL_ `boolean isSmallImage` - Boolean to indicate which type of image to send, true - small image | false - large image. DEFAULT - FALSE.
 
-> PRIVATE MESSAGE
+Method returns boolean value TRUE if message is sent successfully. ELSE, it throws exception.
 
-`HashMap<String,String> sendMessage(String channel, String text, String user);`
+> _**PRIVATE MESSAGE**_
 
-Method accepts 3 arguments:
+`boolean sendMessage(String channel, String text, String user, boolean isSmallImage);`
 
-> `String channel` - ID/Name of channel on which message will be posted
+Method accepts 3 arguments + 1 optional:
 
-> `String text` - Text to send, which will be displayed in message
+> `String channel` - ID/Name of channel on which message will be posted,
 
-> `String user` - User to which you want to send message. 
+> `String text` - Text of the message being send,
 
-Method returns map of key-value with keys "status" and "message", showing if message was sent successfully, and error details if message failed to send.
+> `String user` - User to whom message will be sent.
 
-### 2. **_Create schedules_**
+> _OPTIONAL_ `boolean isSmallImage` - Boolean to indicate which type of image to send, true - small image | false - large image. DEFAULT - FALSE.
 
-`String createSchedule(String channel, String text, Date postAt, boolean doRepeat);`
+Method returns boolean value TRUE if message is sent successfully. ELSE, it throws exception.
+
+> _**POLL MESSAGE**_
+
+`boolean sendMessagePoll(String channel, String text, List<String> voteOptions, UUID pollID);`
 
 Method accepts 4 arguments:
 
-> `String channel` - ID/Name of channel to which to send message
+> `String channel` - ID/Name of channel on which poll will be posted,
 
-> `String text` - Text to send, which will be displayed in message
+> `String text` - Text of the poll being send,
 
-> `Date postAt` - Date and Time at which message will be send
+> `List<String> voteOptions` - List of available options for voting,
 
-> `boolean doRepeat` - True if message is recurring, False if not.
+> `UUID pollID` - Unique ID of poll to create, used to map votes with right poll, and differentiate polls from each other.
 
-Method returns ID of scheduled message in text format, which indicates that message is successfully scheduled and that ID can be used to delete message.
+Method returns TRUE if poll is sent successfully. ELSE, it throws exception.
 
-### 3. **_Delete schedules_**
+### 2. **_Create schedules_**
 
-`boolean deleteSchedule(String messageID, String channel, boolean wasRepeat);`
+> _**NON-REPEATING SCHEDULES**_
+
+`String createSchedule(String channel, String text, Date postAt);`
 
 Method accepts 3 arguments:
 
-> `String messageID` - ID of the message to delete
+> `String channel` - ID/Name of channel to which to schedule message,
 
-> `String channel` - ID/Name of channel where message was scheduled
+> `String text` - Text of the message being scheduled,
 
-> `boolean wasRepeat` - TRUE if message was recurring, false if not.
+> `Date postAt` - Date and Time at which message will be posted.
 
-Method returns boolean value which is equal to **TRUE** if message is successfully deleted and **FALSE** if deleting failed.
+Method returns ID of the scheduled message if message was scheduled successfully. ELSE, it throws exception.
+
+> _**REPEATING SCHEDULES**_
+
+`String createSchedule(String channel, String text, Date postAt, String repeatInterval);`
+
+Method accepts 4 arguments:
+
+> `String channel` - ID/Name of channel to which to schedule message,
+
+> `String text` - Text of the message being scheduled,
+
+> `Date postAt` - Date and Time at which message will be posted,
+
+> `String repeatInterval` - Text indicating the interval of recurring schedule. At the moment, only "WEEKLY" is supported.
+
+Method returns all scheduled messages IDs in one String if message was scheduled successfully. ELSE, it throws exception.
+
+### 3. **_Delete schedules_**
+
+`boolean deleteSchedule(String scheduleID, String channel);`
+
+Method accepts 2 arguments:
+
+> `String scheduleID` - ID of the schedule user wants to delete,
+
+> `String channel` - ID/Name of channel where message was scheduled.
+
+Method returns TRUE if schedule is deleted successfully. ELSE, it throws exception.
 
 ### 4. **_Get list of channels_**
 
-`List<String> getChannelsList();`
+`List<Channel> getChannelsList();`
 
 Method doesn't accept any arguments.
 
-Returns the String list of channels (channel names) to enable selecting channel to which to send message.
+Method returns a list of Channel objects with name and id of each channel.
