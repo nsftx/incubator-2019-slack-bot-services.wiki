@@ -1,9 +1,10 @@
-# Krajnje tacke API-ja
+# Welcome-bot API
 
-## Rad sa porukama:
+## Message operations:
 
-1. ### Kreiraj poruku (POST):
-* primjer: "https://localhost:8080/api/messages"
+1. ### Creating message (POST):
+* example: "https://localhost:8080/api/messages"
+***
 * request body:
 ```
 {  
@@ -11,6 +12,7 @@
 	"title": "12312312"  
 } 
 ```
+***
 * response body:
 ```
 {
@@ -20,7 +22,8 @@
     "created_at": "2019-07-24T09:59:22.206+0000"
 }
 ```
-
+* response header: 
+***
 2. ### Dohvati sve poruke (GET):
 * "/api/messages"
 * primjer: "https://localhost:8080/api/messages"
