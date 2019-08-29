@@ -13,7 +13,7 @@ Some methods require arguments to be passed in order to use them.
 
 > _**PUBLIC MESSAGE**_
 
-`boolean sendMessage(String channel, String text, boolean isSmallImage) throws SlackApiException;`
+`void sendMessage(String channel, String text, boolean isSmallImage) throws SlackApiException;`
 
 Method accepts 2 arguments + 1 optional:
 
@@ -23,11 +23,11 @@ Method accepts 2 arguments + 1 optional:
 
 > _OPTIONAL_ `boolean isSmallImage` - Boolean to indicate which type of image to send, true - small image | false - large image. DEFAULT - FALSE.
 
-Method returns boolean value TRUE if message is sent successfully. ELSE, it throws exception.
+If message sending fails, method throws exception.
 
 > _**PRIVATE MESSAGE**_
 
-`boolean sendMessage(String channel, String text, String user, boolean isSmallImage) throws SlackApiException;`
+`void sendMessage(String channel, String text, String user, boolean isSmallImage) throws SlackApiException;`
 
 Method accepts 3 arguments + 1 optional:
 
@@ -39,7 +39,7 @@ Method accepts 3 arguments + 1 optional:
 
 > _OPTIONAL_ `boolean isSmallImage` - Boolean to indicate which type of image to send, true - small image | false - large image. DEFAULT - FALSE.
 
-Method returns boolean value TRUE if message is sent successfully. ELSE, it throws exception.
+If message sending fails, method throws exception.
 
 ### 2. **_Create polls_**
 
@@ -117,7 +117,7 @@ Method returns all scheduled messages IDs in one String if message was scheduled
 
 ### 6. **_Delete schedules_**
 
-`boolean deleteSchedule(String channel, String scheduleID) throws SlackApiException;`
+`void deleteSchedule(String channel, String scheduleID) throws SlackApiException;`
 
 Method accepts 2 arguments:
 
